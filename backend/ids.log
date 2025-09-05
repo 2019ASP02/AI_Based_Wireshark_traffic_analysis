@@ -1,0 +1,450 @@
+2025-09-04 21:47:26,635 - INFO - Using device: cpu
+2025-09-04 21:53:55,177 - INFO - Uploading file: trafic20250902AM.pcapng
+2025-09-04 21:53:55,177 - INFO - Saved PCAPNG to uploads\trafic20250902AM.pcapng
+2025-09-04 21:53:56,103 - INFO - Read 534 packets from uploads\trafic20250902AM.pcapng
+2025-09-04 21:53:56,591 - INFO - CSV saved to csvs\trafic20250902AM.csv
+2025-09-04 21:54:12,701 - INFO - Uploading file: trafic20250904PM.pcapng
+2025-09-04 21:54:12,768 - INFO - Saved PCAPNG to uploads\trafic20250904PM.pcapng
+2025-09-04 21:58:46,148 - INFO - Read 67463 packets from uploads\trafic20250904PM.pcapng
+2025-09-04 21:59:29,968 - INFO - CSV saved to csvs\trafic20250904PM.csv
+2025-09-04 21:59:30,023 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,065 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,113 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,150 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,193 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,225 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,257 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,307 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,350 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,379 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,417 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,452 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,481 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,516 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,550 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,602 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,665 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,696 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,734 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,767 - INFO - Fetched logs for frontend
+2025-09-04 21:59:30,819 - INFO - Fetched logs for frontend
+2025-09-04 22:00:16,707 - INFO - Fetched logs for frontend
+2025-09-04 22:01:16,411 - INFO - Fetched logs for frontend
+2025-09-04 22:02:16,729 - INFO - Fetched logs for frontend
+2025-09-04 22:03:16,426 - INFO - Fetched logs for frontend
+2025-09-04 22:04:16,726 - INFO - Fetched logs for frontend
+2025-09-04 22:05:16,412 - INFO - Fetched logs for frontend
+2025-09-04 22:06:16,689 - INFO - Fetched logs for frontend
+2025-09-04 22:07:16,417 - INFO - Fetched logs for frontend
+2025-09-04 22:08:16,713 - INFO - Fetched logs for frontend
+2025-09-04 22:09:16,422 - INFO - Fetched logs for frontend
+2025-09-04 22:10:16,710 - INFO - Fetched logs for frontend
+2025-09-04 22:11:16,438 - INFO - Fetched logs for frontend
+2025-09-04 22:12:16,718 - INFO - Fetched logs for frontend
+2025-09-04 22:13:16,412 - INFO - Fetched logs for frontend
+2025-09-04 22:14:16,735 - INFO - Fetched logs for frontend
+2025-09-04 22:15:16,409 - INFO - Fetched logs for frontend
+2025-09-04 22:16:16,704 - INFO - Fetched logs for frontend
+2025-09-04 22:17:16,398 - INFO - Fetched logs for frontend
+2025-09-04 22:18:16,717 - INFO - Fetched logs for frontend
+2025-09-04 22:19:16,418 - INFO - Fetched logs for frontend
+2025-09-04 22:20:16,707 - INFO - Fetched logs for frontend
+2025-09-04 22:21:16,409 - INFO - Fetched logs for frontend
+2025-09-04 22:22:16,711 - INFO - Fetched logs for frontend
+2025-09-04 22:23:16,430 - INFO - Fetched logs for frontend
+2025-09-04 22:24:16,734 - INFO - Fetched logs for frontend
+2025-09-04 22:25:16,412 - INFO - Fetched logs for frontend
+2025-09-04 22:26:16,727 - INFO - Fetched logs for frontend
+2025-09-04 22:27:16,427 - INFO - Fetched logs for frontend
+2025-09-04 22:28:16,748 - INFO - Fetched logs for frontend
+2025-09-04 22:29:16,421 - INFO - Fetched logs for frontend
+2025-09-04 22:30:16,750 - INFO - Fetched logs for frontend
+2025-09-04 22:31:16,387 - INFO - Fetched logs for frontend
+2025-09-04 22:32:16,712 - INFO - Fetched logs for frontend
+2025-09-04 22:33:16,407 - INFO - Fetched logs for frontend
+2025-09-04 22:34:16,716 - INFO - Fetched logs for frontend
+2025-09-04 22:34:22,341 - INFO - Fetched logs for frontend
+2025-09-04 22:34:28,728 - INFO - Fetched logs for frontend
+2025-09-04 22:34:33,421 - INFO - Fetched logs for frontend
+2025-09-04 22:34:38,409 - INFO - Fetched logs for frontend
+2025-09-04 22:34:43,394 - INFO - Fetched logs for frontend
+2025-09-04 22:34:48,419 - INFO - Fetched logs for frontend
+2025-09-04 22:34:53,402 - INFO - Fetched logs for frontend
+2025-09-04 22:34:58,427 - INFO - Fetched logs for frontend
+2025-09-04 22:35:03,406 - INFO - Fetched logs for frontend
+2025-09-04 22:35:08,422 - INFO - Fetched logs for frontend
+2025-09-04 22:35:13,398 - INFO - Fetched logs for frontend
+2025-09-04 22:35:18,416 - INFO - Fetched logs for frontend
+2025-09-04 22:36:16,697 - INFO - Fetched logs for frontend
+2025-09-04 22:37:16,415 - INFO - Fetched logs for frontend
+2025-09-04 22:38:16,704 - INFO - Fetched logs for frontend
+2025-09-04 22:39:16,423 - INFO - Fetched logs for frontend
+2025-09-04 22:40:16,695 - INFO - Fetched logs for frontend
+2025-09-04 22:41:16,405 - INFO - Fetched logs for frontend
+2025-09-04 22:42:16,746 - INFO - Fetched logs for frontend
+2025-09-04 22:43:16,409 - INFO - Fetched logs for frontend
+2025-09-04 22:44:16,708 - INFO - Fetched logs for frontend
+2025-09-04 22:45:16,401 - INFO - Fetched logs for frontend
+2025-09-04 22:46:16,702 - INFO - Fetched logs for frontend
+2025-09-04 22:47:16,404 - INFO - Fetched logs for frontend
+2025-09-04 22:48:16,732 - INFO - Fetched logs for frontend
+2025-09-04 22:49:16,419 - INFO - Fetched logs for frontend
+2025-09-04 22:50:16,726 - INFO - Fetched logs for frontend
+2025-09-04 22:51:16,446 - INFO - Fetched logs for frontend
+2025-09-04 22:52:16,722 - INFO - Fetched logs for frontend
+2025-09-04 22:53:16,408 - INFO - Fetched logs for frontend
+2025-09-04 22:54:16,731 - INFO - Fetched logs for frontend
+2025-09-04 22:55:16,430 - INFO - Fetched logs for frontend
+2025-09-04 23:10:16,197 - INFO - Fetched logs for frontend
+2025-09-04 23:10:23,385 - INFO - Fetched logs for frontend
+2025-09-04 23:10:28,378 - INFO - Fetched logs for frontend
+2025-09-04 23:10:33,366 - INFO - Fetched logs for frontend
+2025-09-04 23:10:38,348 - INFO - Fetched logs for frontend
+2025-09-04 23:10:43,683 - INFO - Fetched logs for frontend
+2025-09-04 23:10:48,386 - INFO - Fetched logs for frontend
+2025-09-04 23:10:53,386 - INFO - Fetched logs for frontend
+2025-09-04 23:10:58,367 - INFO - Fetched logs for frontend
+2025-09-04 23:11:02,236 - INFO - Fetched logs for frontend
+2025-09-04 23:11:03,376 - INFO - Fetched logs for frontend
+2025-09-04 23:11:08,361 - INFO - Fetched logs for frontend
+2025-09-04 23:11:13,362 - INFO - Fetched logs for frontend
+2025-09-04 23:11:18,368 - INFO - Fetched logs for frontend
+2025-09-04 23:11:23,382 - INFO - Fetched logs for frontend
+2025-09-04 23:11:28,387 - INFO - Fetched logs for frontend
+2025-09-04 23:11:29,639 - INFO - Fetched logs for frontend
+2025-09-04 23:11:33,386 - INFO - Fetched logs for frontend
+2025-09-04 23:11:38,386 - INFO - Fetched logs for frontend
+2025-09-04 23:11:43,375 - INFO - Fetched logs for frontend
+2025-09-04 23:11:46,761 - INFO - Fetched logs for frontend
+2025-09-04 23:11:48,385 - INFO - Fetched logs for frontend
+2025-09-04 23:11:53,357 - INFO - Fetched logs for frontend
+2025-09-04 23:11:58,381 - INFO - Fetched logs for frontend
+2025-09-04 23:12:03,372 - INFO - Fetched logs for frontend
+2025-09-04 23:12:08,740 - INFO - Fetched logs for frontend
+2025-09-04 23:12:13,393 - INFO - Fetched logs for frontend
+2025-09-04 23:12:18,412 - INFO - Fetched logs for frontend
+2025-09-04 23:12:22,039 - INFO - Training model with CSV: "D:\project\AI_powered_IDS\backend\csvs\trafic20250904PM.csv"
+2025-09-04 23:12:22,039 - ERROR - CSV file not found: csvs\"D:\project\AI_powered_IDS\backend\csvs\trafic20250904PM.csv"
+2025-09-04 23:12:22,039 - ERROR - Error in train_model: 404: CSV not found
+2025-09-04 23:12:23,422 - INFO - Fetched logs for frontend
+2025-09-04 23:12:28,418 - INFO - Fetched logs for frontend
+2025-09-04 23:12:33,417 - INFO - Fetched logs for frontend
+2025-09-04 23:12:38,408 - INFO - Fetched logs for frontend
+2025-09-04 23:12:43,400 - INFO - Fetched logs for frontend
+2025-09-04 23:12:48,399 - INFO - Fetched logs for frontend
+2025-09-04 23:12:50,138 - INFO - Training model with CSV: D:\project\AI_powered_IDS\backend\csvs\trafic20250904PM.csv
+2025-09-04 23:12:50,819 - INFO - Loaded 67463 rows from D:\project\AI_powered_IDS\backend\csvs\trafic20250904PM.csv
+2025-09-04 23:12:54,036 - INFO - Feature matrix shape: (67463, 24)
+2025-09-04 23:13:19,603 - INFO - Epoch 1/40  Train Loss: 0.650130  Val Loss: 0.334028
+2025-09-04 23:13:19,653 - INFO - Saved model with val_loss: 0.334028 to models\best_autoencoder.pth
+2025-09-04 23:13:35,701 - INFO - Saved model with val_loss: 0.115978 to models\best_autoencoder.pth
+2025-09-04 23:13:45,558 - INFO - Saved model with val_loss: 0.035649 to models\best_autoencoder.pth
+2025-09-04 23:13:54,285 - INFO - Saved model with val_loss: 0.015362 to models\best_autoencoder.pth
+2025-09-04 23:14:02,957 - INFO - Epoch 5/40  Train Loss: 0.012747  Val Loss: 0.009778
+2025-09-04 23:14:02,973 - INFO - Saved model with val_loss: 0.009778 to models\best_autoencoder.pth
+2025-09-04 23:14:11,427 - INFO - Saved model with val_loss: 0.008183 to models\best_autoencoder.pth
+2025-09-04 23:14:19,554 - INFO - Saved model with val_loss: 0.007021 to models\best_autoencoder.pth
+2025-09-04 23:14:37,177 - INFO - Saved model with val_loss: 0.006042 to models\best_autoencoder.pth
+2025-09-04 23:14:46,244 - INFO - Epoch 10/40  Train Loss: 0.005870  Val Loss: 0.007268
+2025-09-04 23:14:54,661 - INFO - Saved model with val_loss: 0.005482 to models\best_autoencoder.pth
+2025-09-04 23:15:11,709 - INFO - Saved model with val_loss: 0.004501 to models\best_autoencoder.pth
+2025-09-04 23:15:29,475 - INFO - Epoch 15/40  Train Loss: 0.004486  Val Loss: 0.003391
+2025-09-04 23:15:29,475 - INFO - Saved model with val_loss: 0.003391 to models\best_autoencoder.pth
+2025-09-04 23:15:38,749 - INFO - Saved model with val_loss: 0.002866 to models\best_autoencoder.pth
+2025-09-04 23:16:11,901 - INFO - Epoch 20/40  Train Loss: 0.004080  Val Loss: 0.004270
+2025-09-04 23:16:37,170 - INFO - Saved model with val_loss: 0.002408 to models\best_autoencoder.pth
+2025-09-04 23:16:55,056 - INFO - Epoch 25/40  Train Loss: 0.003526  Val Loss: 0.005458
+2025-09-04 23:17:13,106 - INFO - Saved model with val_loss: 0.002214 to models\best_autoencoder.pth
+2025-09-04 23:17:30,413 - INFO - Saved model with val_loss: 0.002158 to models\best_autoencoder.pth
+2025-09-04 23:17:39,603 - INFO - Epoch 30/40  Train Loss: 0.002430  Val Loss: 0.002347
+2025-09-04 23:18:18,326 - INFO - Epoch 35/40  Train Loss: 0.002331  Val Loss: 0.002525
+2025-09-04 23:18:59,581 - INFO - Epoch 40/40  Train Loss: 0.002068  Val Loss: 0.001817
+2025-09-04 23:18:59,581 - INFO - Saved model with val_loss: 0.001817 to models\best_autoencoder.pth
+2025-09-04 23:18:59,598 - INFO - Saved scaler, encoders, and input_dim to models
+2025-09-04 23:18:59,598 - INFO - Training complete. Best val loss: 0.001817
+2025-09-04 23:18:59,716 - INFO - Fetched logs for frontend
+2025-09-04 23:18:59,772 - INFO - Fetched logs for frontend
+2025-09-04 23:18:59,820 - INFO - Fetched logs for frontend
+2025-09-04 23:18:59,875 - INFO - Fetched logs for frontend
+2025-09-04 23:18:59,926 - INFO - Fetched logs for frontend
+2025-09-04 23:18:59,980 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,044 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,092 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,152 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,205 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,280 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,332 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,389 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,418 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,474 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,535 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,606 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,658 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,682 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,733 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,783 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,837 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,884 - INFO - Fetched logs for frontend
+2025-09-04 23:19:00,938 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,002 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,065 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,113 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,161 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,232 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,291 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,349 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,406 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,466 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,527 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,580 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,641 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,712 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,751 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,783 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,831 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,894 - INFO - Fetched logs for frontend
+2025-09-04 23:19:01,948 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,007 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,063 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,117 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,163 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,225 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,292 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,340 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,404 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,452 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,500 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,557 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,612 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,675 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,751 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,797 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,844 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,882 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,917 - INFO - Fetched logs for frontend
+2025-09-04 23:19:02,976 - INFO - Fetched logs for frontend
+2025-09-04 23:19:03,046 - INFO - Fetched logs for frontend
+2025-09-04 23:19:03,088 - INFO - Fetched logs for frontend
+2025-09-04 23:19:03,155 - INFO - Fetched logs for frontend
+2025-09-04 23:19:03,216 - INFO - Fetched logs for frontend
+2025-09-04 23:19:03,267 - INFO - Fetched logs for frontend
+2025-09-04 23:19:03,324 - INFO - Fetched logs for frontend
+2025-09-04 23:19:03,392 - INFO - Fetched logs for frontend
+2025-09-04 23:19:03,448 - INFO - Fetched logs for frontend
+2025-09-04 23:19:08,405 - INFO - Fetched logs for frontend
+2025-09-04 23:19:13,390 - INFO - Fetched logs for frontend
+2025-09-04 23:19:18,385 - INFO - Fetched logs for frontend
+2025-09-04 23:19:23,351 - INFO - Fetched logs for frontend
+2025-09-04 23:19:28,705 - INFO - Fetched logs for frontend
+2025-09-04 23:19:33,377 - INFO - Fetched logs for frontend
+2025-09-04 23:19:38,381 - INFO - Fetched logs for frontend
+2025-09-04 23:19:43,380 - INFO - Fetched logs for frontend
+2025-09-04 23:19:48,370 - INFO - Fetched logs for frontend
+2025-09-04 23:19:53,386 - INFO - Fetched logs for frontend
+2025-09-04 23:19:58,384 - INFO - Fetched logs for frontend
+2025-09-04 23:20:03,374 - INFO - Fetched logs for frontend
+2025-09-04 23:20:08,391 - INFO - Fetched logs for frontend
+2025-09-04 23:20:13,376 - INFO - Fetched logs for frontend
+2025-09-04 23:20:18,376 - INFO - Fetched logs for frontend
+2025-09-04 23:20:23,383 - INFO - Fetched logs for frontend
+2025-09-04 23:20:28,378 - INFO - Fetched logs for frontend
+2025-09-04 23:20:33,377 - INFO - Fetched logs for frontend
+2025-09-04 23:20:38,709 - INFO - Fetched logs for frontend
+2025-09-04 23:20:43,401 - INFO - Fetched logs for frontend
+2025-09-04 23:20:48,703 - INFO - Fetched logs for frontend
+2025-09-04 23:20:53,385 - INFO - Fetched logs for frontend
+2025-09-04 23:20:58,710 - INFO - Fetched logs for frontend
+2025-09-04 23:21:03,373 - INFO - Fetched logs for frontend
+2025-09-04 23:21:08,662 - INFO - Fetched logs for frontend
+2025-09-04 23:21:13,377 - INFO - Fetched logs for frontend
+2025-09-04 23:21:18,703 - INFO - Fetched logs for frontend
+2025-09-04 23:21:23,388 - INFO - Fetched logs for frontend
+2025-09-04 23:21:28,700 - INFO - Fetched logs for frontend
+2025-09-04 23:21:33,380 - INFO - Fetched logs for frontend
+2025-09-04 23:21:38,695 - INFO - Fetched logs for frontend
+2025-09-04 23:21:43,410 - INFO - Fetched logs for frontend
+2025-09-04 23:21:48,708 - INFO - Fetched logs for frontend
+2025-09-04 23:21:53,392 - INFO - Fetched logs for frontend
+2025-09-04 23:21:58,708 - INFO - Fetched logs for frontend
+2025-09-04 23:22:03,378 - INFO - Fetched logs for frontend
+2025-09-04 23:22:08,665 - INFO - Fetched logs for frontend
+2025-09-04 23:22:13,381 - INFO - Fetched logs for frontend
+2025-09-04 23:22:18,709 - INFO - Fetched logs for frontend
+2025-09-04 23:22:23,386 - INFO - Fetched logs for frontend
+2025-09-04 23:22:28,709 - INFO - Fetched logs for frontend
+2025-09-04 23:22:33,394 - INFO - Fetched logs for frontend
+2025-09-04 23:22:38,675 - INFO - Fetched logs for frontend
+2025-09-04 23:22:43,386 - INFO - Fetched logs for frontend
+2025-09-04 23:22:48,713 - INFO - Fetched logs for frontend
+2025-09-04 23:22:53,383 - INFO - Fetched logs for frontend
+2025-09-04 23:22:58,697 - INFO - Fetched logs for frontend
+2025-09-04 23:23:03,377 - INFO - Fetched logs for frontend
+2025-09-04 23:23:08,676 - INFO - Fetched logs for frontend
+2025-09-04 23:23:13,372 - INFO - Fetched logs for frontend
+2025-09-04 23:23:18,699 - INFO - Fetched logs for frontend
+2025-09-04 23:23:23,380 - INFO - Fetched logs for frontend
+2025-09-04 23:23:28,702 - INFO - Fetched logs for frontend
+2025-09-04 23:23:33,381 - INFO - Fetched logs for frontend
+2025-09-04 23:23:38,711 - INFO - Fetched logs for frontend
+2025-09-04 23:23:43,389 - INFO - Fetched logs for frontend
+2025-09-04 23:23:48,700 - INFO - Fetched logs for frontend
+2025-09-04 23:23:53,411 - INFO - Fetched logs for frontend
+2025-09-04 23:23:58,697 - INFO - Fetched logs for frontend
+2025-09-04 23:24:03,361 - INFO - Fetched logs for frontend
+2025-09-04 23:24:08,698 - INFO - Fetched logs for frontend
+2025-09-04 23:24:13,377 - INFO - Fetched logs for frontend
+2025-09-04 23:24:18,683 - INFO - Fetched logs for frontend
+2025-09-04 23:24:20,146 - INFO - Analyzing file: trafic20250902AM.pcapng
+2025-09-04 23:24:20,174 - INFO - Loaded scaler, encoders, and input_dim
+2025-09-04 23:24:20,219 - INFO - Loaded model from models\best_autoencoder.pth
+2025-09-04 23:24:20,235 - INFO - Saved PCAPNG to uploads\trafic20250902AM.pcapng
+2025-09-04 23:24:21,482 - INFO - Read 534 packets from uploads\trafic20250902AM.pcapng
+2025-09-04 23:24:21,866 - INFO - CSV saved to csvs\trafic20250902AM_new.csv
+2025-09-04 23:24:21,945 - INFO - Loaded 534 rows from csvs\trafic20250902AM_new.csv
+2025-09-04 23:24:21,994 - INFO - Feature matrix shape: (534, 24)
+2025-09-04 23:24:22,018 - INFO - Reconstruction error mean=6.936593e+00, std=4.335161e+01, threshold=1.369914e+02
+2025-09-04 23:24:22,058 - INFO - Anomalies saved to: anomalies\trafic20250902AM_anomalies.csv
+2025-09-04 23:24:22,058 - INFO - Total anomalies detected: 8 out of 534
+2025-09-04 23:24:22,089 - INFO - Fetched logs for frontend
+2025-09-04 23:24:23,695 - INFO - Fetched logs for frontend
+2025-09-04 23:24:28,384 - INFO - Fetched logs for frontend
+2025-09-04 23:24:33,709 - INFO - Fetched logs for frontend
+2025-09-04 23:24:38,430 - INFO - Fetched logs for frontend
+2025-09-04 23:24:43,713 - INFO - Fetched logs for frontend
+2025-09-04 23:24:48,398 - INFO - Fetched logs for frontend
+2025-09-04 23:24:49,352 - INFO - Analyzing file: trafic20250902AM.pcapng
+2025-09-04 23:24:49,353 - INFO - Loaded scaler, encoders, and input_dim
+2025-09-04 23:24:49,356 - INFO - Loaded model from models\best_autoencoder.pth
+2025-09-04 23:24:49,357 - INFO - Saved PCAPNG to uploads\trafic20250902AM.pcapng
+2025-09-04 23:24:50,220 - INFO - Read 534 packets from uploads\trafic20250902AM.pcapng
+2025-09-04 23:24:50,638 - INFO - CSV saved to csvs\trafic20250902AM_new.csv
+2025-09-04 23:24:50,738 - INFO - Loaded 534 rows from csvs\trafic20250902AM_new.csv
+2025-09-04 23:24:50,825 - INFO - Feature matrix shape: (534, 24)
+2025-09-04 23:24:50,842 - INFO - Reconstruction error mean=6.936593e+00, std=4.335161e+01, threshold=1.369914e+02
+2025-09-04 23:24:50,906 - INFO - Anomalies saved to: anomalies\trafic20250902AM_anomalies.csv
+2025-09-04 23:24:50,909 - INFO - Total anomalies detected: 8 out of 534
+2025-09-04 23:24:53,740 - INFO - Fetched logs for frontend
+2025-09-04 23:24:58,402 - INFO - Fetched logs for frontend
+2025-09-04 23:25:03,722 - INFO - Fetched logs for frontend
+2025-09-04 23:25:08,410 - INFO - Fetched logs for frontend
+2025-09-04 23:25:13,730 - INFO - Fetched logs for frontend
+2025-09-04 23:25:18,417 - INFO - Fetched logs for frontend
+2025-09-04 23:25:23,735 - INFO - Fetched logs for frontend
+2025-09-04 23:25:28,406 - INFO - Fetched logs for frontend
+2025-09-04 23:26:16,743 - INFO - Fetched logs for frontend
+2025-09-04 23:26:33,312 - INFO - Fetched logs for frontend
+2025-09-04 23:36:35,431 - INFO - Using device: cpu
+2025-09-04 23:37:44,796 - INFO - Uploading file: trafic20250902AM.pcapng
+2025-09-04 23:37:44,799 - INFO - Saved PCAPNG to uploads\trafic20250902AM.pcapng
+2025-09-04 23:37:45,666 - INFO - Read 534 packets from uploads\trafic20250902AM.pcapng
+2025-09-04 23:37:45,889 - INFO - CSV saved to csvs\trafic20250902AM.csv
+2025-09-04 23:37:45,907 - INFO - Fetched logs for frontend
+2025-09-04 23:38:12,073 - INFO - Uploading file: trafic20250904PM.pcapng
+2025-09-04 23:38:12,136 - INFO - Saved PCAPNG to uploads\trafic20250904PM.pcapng
+2025-09-04 23:41:34,349 - INFO - Read 67463 packets from uploads\trafic20250904PM.pcapng
+2025-09-04 23:42:10,901 - INFO - CSV saved to csvs\trafic20250904PM.csv
+2025-09-04 23:42:10,980 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,044 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,113 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,184 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,247 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,315 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,402 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,489 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,565 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,617 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,671 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,725 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,768 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,799 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,849 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,897 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,930 - INFO - Fetched logs for frontend
+2025-09-04 23:42:11,989 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,050 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,104 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,162 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,222 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,263 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,303 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,373 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,425 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,492 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,547 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,621 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,694 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,755 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,803 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,843 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,896 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,951 - INFO - Fetched logs for frontend
+2025-09-04 23:42:12,999 - INFO - Fetched logs for frontend
+2025-09-04 23:42:13,065 - INFO - Fetched logs for frontend
+2025-09-04 23:42:13,133 - INFO - Fetched logs for frontend
+2025-09-04 23:42:13,200 - INFO - Fetched logs for frontend
+2025-09-04 23:42:13,263 - INFO - Fetched logs for frontend
+2025-09-04 23:42:13,334 - INFO - Fetched logs for frontend
+2025-09-04 23:42:13,401 - INFO - Fetched logs for frontend
+2025-09-04 23:42:13,448 - INFO - Fetched logs for frontend
+2025-09-04 23:42:13,518 - INFO - Fetched logs for frontend
+2025-09-04 23:42:13,561 - INFO - Fetched logs for frontend
+2025-09-04 23:42:13,615 - INFO - Fetched logs for frontend
+2025-09-04 23:42:13,702 - INFO - Fetched logs for frontend
+2025-09-04 23:42:14,423 - INFO - Fetched logs for frontend
+2025-09-04 23:42:19,405 - INFO - Fetched logs for frontend
+2025-09-04 23:42:24,388 - INFO - Fetched logs for frontend
+2025-09-04 23:42:29,401 - INFO - Fetched logs for frontend
+2025-09-04 23:42:34,393 - INFO - Fetched logs for frontend
+2025-09-04 23:42:39,406 - INFO - Fetched logs for frontend
+2025-09-04 23:42:44,403 - INFO - Fetched logs for frontend
+2025-09-04 23:42:49,413 - INFO - Fetched logs for frontend
+2025-09-04 23:42:54,389 - INFO - Fetched logs for frontend
+2025-09-04 23:42:59,402 - INFO - Fetched logs for frontend
+2025-09-04 23:43:04,436 - INFO - Fetched logs for frontend
+2025-09-04 23:43:09,414 - INFO - Fetched logs for frontend
+2025-09-04 23:52:45,421 - INFO - Training model with CSV: D:\project\AI_powered_IDS\backend\csvs\trafic20250904PM.csv
+2025-09-04 23:52:45,806 - INFO - Loaded 67463 rows from D:\project\AI_powered_IDS\backend\csvs\trafic20250904PM.csv
+2025-09-04 23:52:47,898 - INFO - Feature matrix shape: (67463, 24)
+2025-09-04 23:53:08,526 - INFO - Epoch 1/40  Train Loss: 0.666473  Val Loss: 0.401795
+2025-09-04 23:53:08,547 - INFO - Saved model with val_loss: 0.401795 to models\best_autoencoder.pth
+2025-09-04 23:53:18,854 - INFO - Saved model with val_loss: 0.155535 to models\best_autoencoder.pth
+2025-09-04 23:53:25,371 - INFO - Saved model with val_loss: 0.054458 to models\best_autoencoder.pth
+2025-09-04 23:53:32,457 - INFO - Saved model with val_loss: 0.020656 to models\best_autoencoder.pth
+2025-09-04 23:53:40,587 - INFO - Epoch 5/40  Train Loss: 0.017880  Val Loss: 0.016291
+2025-09-04 23:53:40,592 - INFO - Saved model with val_loss: 0.016291 to models\best_autoencoder.pth
+2025-09-04 23:53:47,805 - INFO - Saved model with val_loss: 0.012790 to models\best_autoencoder.pth
+2025-09-04 23:53:54,962 - INFO - Saved model with val_loss: 0.011704 to models\best_autoencoder.pth
+2025-09-04 23:54:01,768 - INFO - Saved model with val_loss: 0.009541 to models\best_autoencoder.pth
+2025-09-04 23:54:17,587 - INFO - Epoch 10/40  Train Loss: 0.011494  Val Loss: 0.010124
+2025-09-04 23:54:24,820 - INFO - Saved model with val_loss: 0.008926 to models\best_autoencoder.pth
+2025-09-04 23:54:29,287 - INFO - Saved model with val_loss: 0.006868 to models\best_autoencoder.pth
+2025-09-04 23:54:34,336 - INFO - Saved model with val_loss: 0.005770 to models\best_autoencoder.pth
+2025-09-04 23:54:40,401 - INFO - Saved model with val_loss: 0.005345 to models\best_autoencoder.pth
+2025-09-04 23:54:44,013 - INFO - Epoch 15/40  Train Loss: 0.006126  Val Loss: 0.006410
+2025-09-04 23:54:47,765 - INFO - Saved model with val_loss: 0.004941 to models\best_autoencoder.pth
+2025-09-04 23:54:53,925 - INFO - Saved model with val_loss: 0.004559 to models\best_autoencoder.pth
+2025-09-04 23:54:57,780 - INFO - Saved model with val_loss: 0.003901 to models\best_autoencoder.pth
+2025-09-04 23:55:01,608 - INFO - Epoch 20/40  Train Loss: 0.004315  Val Loss: 0.005103
+2025-09-04 23:55:07,646 - INFO - Saved model with val_loss: 0.003609 to models\best_autoencoder.pth
+2025-09-04 23:55:18,540 - INFO - Saved model with val_loss: 0.003520 to models\best_autoencoder.pth
+2025-09-04 23:55:23,679 - INFO - Epoch 25/40  Train Loss: 0.003709  Val Loss: 0.005801
+2025-09-04 23:55:33,858 - INFO - Saved model with val_loss: 0.003117 to models\best_autoencoder.pth
+2025-09-04 23:55:49,810 - INFO - Epoch 30/40  Train Loss: 0.003518  Val Loss: 0.003074
+2025-09-04 23:55:49,810 - INFO - Saved model with val_loss: 0.003074 to models\best_autoencoder.pth
+2025-09-04 23:56:00,264 - INFO - Saved model with val_loss: 0.002813 to models\best_autoencoder.pth
+2025-09-04 23:56:15,797 - INFO - Epoch 35/40  Train Loss: 0.005278  Val Loss: 0.005373
+2025-09-04 23:56:20,728 - INFO - Saved model with val_loss: 0.002385 to models\best_autoencoder.pth
+2025-09-04 23:56:42,438 - INFO - Epoch 40/40  Train Loss: 0.003004  Val Loss: 0.002472
+2025-09-04 23:56:42,447 - INFO - Saved scaler, encoders, and input_dim to models
+2025-09-04 23:56:42,447 - INFO - Training complete. Best val loss: 0.002385
+2025-09-04 23:59:52,619 - INFO - Analyzing file: trafic20250902AM.pcapng
+2025-09-04 23:59:52,731 - INFO - Loaded scaler, encoders, and input_dim
+2025-09-04 23:59:52,839 - INFO - Loaded model from models\best_autoencoder.pth
+2025-09-04 23:59:52,845 - INFO - Saved PCAPNG to uploads\trafic20250902AM.pcapng
+2025-09-04 23:59:54,050 - INFO - Read 534 packets from uploads\trafic20250902AM.pcapng
+2025-09-04 23:59:54,441 - INFO - CSV saved to csvs\trafic20250902AM_new.csv
+2025-09-04 23:59:54,540 - INFO - Loaded 534 rows from csvs\trafic20250902AM_new.csv
+2025-09-04 23:59:54,622 - INFO - Feature matrix shape: (534, 24)
+2025-09-04 23:59:54,639 - INFO - Reconstruction error mean=1.201046e+01, std=6.970689e+01, threshold=2.211311e+02
+2025-09-04 23:59:54,672 - INFO - Anomalies saved to: anomalies\trafic20250902AM_anomalies.csv
+2025-09-04 23:59:54,672 - INFO - Total anomalies detected: 8 out of 534
